@@ -1,0 +1,33 @@
+# ===== CDK (AWS) =====
+cdk.out/
+cdk.context.json
+
+# (optional) synthesized templates you might export
+*.template.json
+
+# ===== Node / TypeScript =====
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== Env / secrets =====
+.env
+.env.*
+*.pem
+*.key
+
+# ===== macOS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+.Icon?
+._*
+
+# ===== Editor (optional) =====
+.vscode/
+.idea/
